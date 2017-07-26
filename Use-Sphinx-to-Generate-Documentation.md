@@ -51,7 +51,7 @@
     $ make html
     ```
 
-9. Create and commit an empty ```.nojekyll``` file in ```build``` directory, otherwise any directory prefixed with ```_``` won't be recognized by GitHub Pages.
+9. Create and commit an empty ```.nojekyll``` file in ```docs``` and ```docs/build``` directory, otherwise any directory prefixed with ```_``` won't be recognized by GitHub Pages.
 
 10. Create a redirecting ```index.html``` in the ```docs``` directory:
 
@@ -69,3 +69,10 @@
     ```
 
 11. Change GitHub repository Settings: GitHub Pages: Source: master branch /docs folder.
+
+12. Every time to update documentation, in ```docs``` directory run:
+
+    ```
+    $ make clean
+    $ make html
+    ```
